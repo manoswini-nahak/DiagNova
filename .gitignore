@@ -9,11 +9,3 @@ instance/
 .coverage
 htmlcov/
 .DS_Store
-*.md
-*.png
-*.jpeg
-*.ipynb
-/images
-/notebooks
-/test_images
-/models
